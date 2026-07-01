@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>장선우 | 콘텐츠 마케터</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #ffe4ef;
+      color: #1a1a1a;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 24px;
+      padding: 60px 50px;
+      max-width: 560px;
+      width: 100%;
+      box-shadow: 0 8px 40px rgba(0, 0, 0, 0.08);
+    }
+
+    .avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff6b9d, #ffb3c6);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 36px;
+      margin-bottom: 28px;
+    }
+
+    .name {
+      font-size: 32px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 8px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #fff0f5;
+      color: #ff6b9d;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 20px;
+      margin-bottom: 32px;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #ebebeb;
+      margin-bottom: 32px;
+    }
+
+    .section-title {
+      font-size: 12px;
+      font-weight: 700;
+      color: #999;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .favorites {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .favorites li {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 18px;
+      background: #fafafa;
+      border-radius: 14px;
+      border: 1px solid #f0f0f0;
+      font-size: 15px;
+      font-weight: 500;
+      transition: background 0.2s;
+    }
+
+    .favorites li:hover {
+      background: #fff0f5;
+      border-color: #ffb3c6;
+    }
+
+    .icon {
+      font-size: 22px;
+      width: 36px;
+      text-align: center;
+    }
+
+    .footer {
+      margin-top: 36px;
+      text-align: center;
+      font-size: 12px;
+      color: #ccc;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">✍️</div>
+    <div class="name">장선우</div>
+    <span class="badge">콘텐츠 마케터</span>
+
+    <hr class="divider" />
+
+    <p class="section-title">좋아하는 것</p>
+    <ul class="favorites">
+      <li>
+        <span class="icon">🎬</span>
+        콘텐츠 제작
+      </li>
+      <li>
+        <span class="icon">▶️</span>
+        유튜브 업로드
+      </li>
+      <li>
+        <span class="icon">📝</span>
+        블로그 작성
+      </li>
+    </ul>
+
+    <div class="footer">Made with Claude Code</div>
+  </div>
+</body>
+</html>
